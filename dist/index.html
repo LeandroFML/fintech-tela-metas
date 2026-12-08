@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Tailwind CSS</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="font-inter">
+
+    <div class="flex flex-row rounded-4xl min-h-dvh">
+
+        <div class="w-16 md:w-56 lg:w-[20%] lg:min-w-60 shrink-0 bg-[#0F4C55] min-h-dvh text-[#CFE3E5] p-2 md:p-3">
+            <div class="flex items-center justify-center md:justify-start">
+                <img src="../dist/images/letra-f.png" alt="" class="h-9 mb-13 ml-0 md:ml-4 ">
+                <h2 class="mb-20 m-7 text-3xl hidden md:block md:mx-3 md:text-xl xl:mx-7 xl:text-2xl 2xl:text-3xl">
+                    FINTECH</h2>
+            </div>
+
+            <div class="flex flex-col m-0 md:m-2 lg:m-4 text-base xl:text-lg 2xl:text-2xl gap-5">
+                <div class="hover:bg-[#1D6470] rounded-2xl flex justify-center md:justify-start p-2">
+                    <img src="../dist/images/apartment.png" alt="" class="h-7 brightness-0 invert shrink-0">
+                    <h2 class="ml-5 hidden md:block">Início</h2>
+                </div>
+
+                <div class="hover:bg-[#1D6470] rounded-2xl flex justify-center md:justify-start p-2">
+                    <img src="../dist/images/alvo-de-dardos.png" alt="" class="h-7 brightness-0 invert shrink-0">
+                    <h2 class="ml-5 hidden md:block">Metas</h2>
+                </div>
+
+                <div class="hover:bg-[#1D6470] rounded-2xl flex justify-center md:justify-start p-2">
+                    <img src="../dist/images/seta-diagonal1.png" alt="" class="h-6 brightness-0 invert shrink-0">
+                    <h2 class="ml-5 hidden md:block">Receitas</h2>
+                </div>
+
+                <div class="hover:bg-[#1D6470] rounded-2xl flex justify-center md:justify-start p-2">
+                    <img src="../dist/images/seta-diagonal.png" alt="" class="h-6 brightness-0 invert shrink-0">
+                    <h2 class="ml-5 hidden md:block">Despesas</h2>
+                </div>
+
+                <div class="hover:bg-[#1D6470] rounded-2xl flex justify-center md:justify-start p-2">
+                    <img src="../dist/images/investimento.png" alt="" class="h-7 brightness-0 invert shrink-0">
+                    <h2 class="ml-5 hidden md:block">Investimentos</h2>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="flex flex-col flex-1 min-w-0">
+
+            <header class="flex flex-col">
+                <div class="h-15 bg-white border-2 border-[#E3E8EC] flex">
+                    <h2 class="text-[#64748B] mt-1 pt-3 ml-2 md:ml-5 whitespace-nowrap">Olá, <span
+                            class="text-[#1E293B]">Usuário</span></h2>
+
+                    <div class="flex flex-row-reverse w-full">
+                        <img src="../dist/images/notificacao.png" alt="" class="h-7 mt-3 mr-2">
+                        <img src="../dist/images/avatar-do-usuario.png" alt="" class="h-7 flex items-center mt-3 mr-2">
+                    </div>
+
+                </div>
+            </header>
+
+            <main class="flex-1 min-w-0">
+                <div class="min-h-dvh bg-[#F5F7F9] p-3 md:p-5 mb-20 text-white">
+
+                    <div class="">
+                        <div class="flex flex-col w-full">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <div class="grid grid-cols-1 gap-6 text-2xl md:text-3xl ml-2 md:ml-5">
+                                    <h1 class="text-[#1E293B] whitespace-nowrap">Minhas Metas</h1>
+                                </div>
+
+                                <div class="flex justify-end flex-1 min-w-fit">
+                                    <a href=""
+                                        class="text-white bg-[#2F9E6B] rounded-2xl h-7 px-3 flex items-center justify-center whitespace-nowrap">+
+                                        Nova meta</a>
+                                </div>
+                            </div>
+
+                            <h3 class="text-[#64748B] ml-2 md:ml-5 mt-2">Acompanhe o progresso dos seus objetivos.</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 ml-2 md:ml-5 gap-4">
+
+                        <div
+                            class="bg-[#FFFFFF] mt-4 rounded-2xl min-h-20 pb-2 w-full min-w-0 border-2 border-[#E3E8EC]">
+                            <h3 class="text-[#64748B] ml-2 mt-2">Total Guardado</h3>
+                            <h2 class="text-[#1E293B] ml-2 mt-2 text-2xl">R$ 12.750,00</h2>
+                        </div>
+
+                        <div
+                            class="bg-[#FFFFFF] mt-4 rounded-2xl min-h-20 pb-2 w-full min-w-0 border-2 border-[#E3E8EC]">
+                            <h3 class="text-[#64748B] ml-2 mt-2">Metas ativas</h3>
+                            <h2 class="text-[#1E293B] ml-2 mt-2 text-2xl">4</h2>
+                        </div>
+
+                        <div
+                            class="bg-[#FFFFFF] mt-4 rounded-2xl min-h-20 pb-2 w-full min-w-0 border-2 border-[#E3E8EC]">
+                            <h3 class="text-[#64748B] ml-2 mt-2">Progresso geral</h3>
+                            <h2 class="text-[#2F9E6B] ml-2 mt-2 text-2xl">18,5%</h2>
+                        </div>
+
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 ml-2 md:ml-5 gap-4">
+
+                        <div
+                            class="bg-white mt-4 rounded-2xl min-h-35 w-full min-w-0 p-4 border-2 border-[#E3E8EC] hover:border-[#2F9E6B]">
+                            <div class="flex">
+                                <h2 class="text-[#1E293B] whitespace-nowrap">Video-Game</h2>
+                                <div class="flex justify-end w-full">
+                                    <a
+                                        class="text-[#2F9E6B] bg-[#E3F0F2] rounded-2xl h-7 w-20 flex items-center justify-center">50%</a>
+                                </div>
+                            </div>
+
+                            <h3 class="text-[#64748B]">Meta: R$ 4.000,00</h3>
+
+                            <div class="bg-[#E5E9EC] h-2 w-full mt-6 rounded-full">
+                                <div class="bg-[#2F9E6B] h-2 w-[50%] rounded-full"></div>
+                            </div>
+
+                            <h3 class="text-[#64748B] mt-4">Guardado <span class="text-[#1E293B]">R$ 2.000,00</span> ·
+                                faltam R$ 2.000,00</h3>
+                        </div>
+
+                        <div
+                            class="bg-white mt-4 rounded-2xl min-h-35 w-full min-w-0 p-4 border-2 border-[#E3E8EC] hover:border-[#2F9E6B]">
+                            <div class="flex">
+                                <h2 class="text-[#1E293B] whitespace-nowrap">Viagem</h2>
+                                <div class="flex justify-end w-full">
+                                    <a
+                                        class="text-[#2F9E6B] bg-[#E3F0F2] rounded-2xl h-7 w-20 flex items-center justify-center">10%</a>
+                                </div>
+                            </div>
+
+                            <h3 class="text-[#64748B]">Meta: R$ 10.000,00</h3>
+
+                            <div class="bg-[#E5E9EC] h-2 w-full mt-6 rounded-full">
+                                <div class="bg-[#2F9E6B] h-2 w-[10%] rounded-full"></div>
+                            </div>
+
+                            <h3 class="text-[#64748B] mt-4">Guardado <span class="text-[#1E293B]">R$ 2.000,00</span> ·
+                                faltam
+                                R$ 8.000,00</h3>
+                        </div>
+
+                        <div
+                            class="bg-white mt-4 rounded-2xl min-h-35 w-full min-w-0 p-4 border-2 border-[#E3E8EC] hover:border-[#2F9E6B]">
+                            <div class="flex">
+                                <h2 class="text-[#1E293B] whitespace-nowrap">Carro</h2>
+                                <div class="flex justify-end w-full">
+                                    <a
+                                        class="text-[#2F9E6B] bg-[#E3F0F2] rounded-2xl h-7 w-20 flex items-center justify-center">20%</a>
+                                </div>
+                            </div>
+
+                            <h3 class="text-[#64748B]">Meta: R$ 50.000,00</h3>
+
+                            <div class="bg-[#E5E9EC] h-2 w-full mt-6 rounded-full">
+                                <div class="bg-[#2F9E6B] h-2 w-[20%] rounded-full"></div>
+                            </div>
+
+                            <h3 class="text-[#64748B] mt-4">Guardado <span class="text-[#1E293B]">R$ 5.000,00</span> ·
+                                faltam R$ 45.000,00</h3>
+                        </div>
+
+                        <div
+                            class="bg-white mt-4 rounded-2xl min-h-35 w-full min-w-0 p-4 border-2 border-[#E3E8EC] hover:border-[#2F9E6B]">
+                            <div class="flex">
+                                <h2 class="text-[#1E293B] whitespace-nowrap">Computador</h2>
+                                <div class="flex justify-end w-full">
+                                    <a
+                                        class="text-[#2F9E6B] bg-[#E3F0F2] rounded-2xl h-7 w-20 flex items-center justify-center">75%</a>
+                                </div>
+                            </div>
+
+                            <h3 class="text-[#64748B]">Meta: R$ 5.000,00</h3>
+
+                            <div class="bg-[#E5E9EC] h-2 w-full mt-6 rounded-full">
+                                <div class="bg-[#2F9E6B] h-2 w-[75%] rounded-full"></div>
+                            </div>
+
+                            <h3 class="text-[#64748B] mt-4">Guardado <span class="text-[#1E293B]">R$ 3.750,00</span> ·
+                                faltam R$ 1.250,00</h3>
+                        </div>
+
+                    </div>
+
+                </div>
+            </main>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
